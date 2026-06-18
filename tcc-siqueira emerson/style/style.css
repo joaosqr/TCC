@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: linear-gradient(to right, #003366, #000000); /* Fundo com azul escuro e preto */
+    color: #FFFFFF;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(to right, #000000, #0055a4); /* Gradiente de preto para azul royal */
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.Titulo {
+    color: #00bfff; /* Azul claro para dar destaque */
+}
+
+header h1 {
+    margin: 0;
+}
+
+.autenticacao a {
+    color: #fff;
+    background-color: #000000;
+    border: 1px solid #00bfff; /* Adicionada borda fina azul */
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin-left: 15px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.autenticacao a:hover {
+    background-color: #00bfff;
+    color: #000000;
+}
+
+.autenticacao_b {
+     color: #fff;
+    background-color: #000000;
+    border: 1px solid #00bfff; /* Adicionada borda fina azul */
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin-left: 15px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.autenticacao_b:hover {
+    background-color: #00bfff;
+    color: #000000;
+}
+
+/* Produtos */
+.produtos {
+    display: flex;
+    justify-content: space-around;
+    margin: 120px 20px;
+}
+
+.cartao {
+    background-color: #FFFFFF; /* Branco para contraste */
+    padding: 12px;
+    text-align: center;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Sombra um pouco mais forte para contraste */
+}
+
+.cartao img {
+    width: 100%;
+    height: auto;
+    background-color: #E6F2FF; /* Fundo azul bem clarinho para imagens */
+    border-radius: 8px;
+}
+
+.cartao p {
+    color: #003366; /* Azul bem escuro para facilitar a leitura */
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Ícones */
+.icones {
+    margin: 50px;
+}
+
+.icone {
+    flex-direction: row;
+    display: flex;
+    font-size: 30px;
+    color: #FFFFFF;
+}
+
+.imgIcon {
+    margin-right: 200px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: #00bfff; /* Azul claro vibrante */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+}
+
+/* Rodapé */
+footer {
+    background: linear-gradient(to right, #000000, #0055a4);
+    color: white;
+    padding-top: 40px;
+    margin-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 40px;
+}
+
+.footer-logo {
+    max-width: 300px;
+}
+
+.footer-logo h2 {
+    color: #00bfff;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.footer-logo p {
+    line-height: 1.6;
+    color: #E6F2FF;
+}
+
+.footer-links, .footer-social {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-links h3, .footer-social h3 {
+    margin-bottom: 15px;
+    color: #00bfff;
+}
+
+.footer-links a, .footer-social a {
+    text-decoration: none;
+    color: #E6F2FF;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover, .footer-social a:hover {
+    color: #00bfff;
+    transform: translateX(5px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 1px solid rgba(0, 191, 255, 0.3); /* Borda azul clara */
+    font-size: 14px;
+    color: #E6F2FF;
+}

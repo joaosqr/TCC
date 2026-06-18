@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #003366, #000000);
+}
+
+.bloco_login {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.titulo img {
+    width: 70px;
+}
+
+.botao_login {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+input.botao_login {
+    background: rgba(255, 255, 255, 0.9);
+    color: #000;
+}
+
+input.botao_login::placeholder {
+    color: #555;
+}
+
+.sexo {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: white;
+    margin: 10px 0;
+}
+
+.sexo label {
+    cursor: pointer;
+}
+
+button.botao_login {
+    background: #0066cc;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.botao_login:hover {
+    background: #0080ff;
+    transform: scale(1.03);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #003366, #000000);
+}
+
+.voltar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.voltar a {
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.voltar a:hover {
+    background-color: #2f3fbd;
+}
+
+.voltar h1 {
+    font-size: 45px; 
+    font-style: italic;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.bloco_login {
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+}
+
+.titulo {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.titulo img {
+    width: 80px;
+}
+
+.titulo h2 {
+    margin-top: 10px;
+    font-size: 24px;
+}
+
+.botao_login {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input.botao_login {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.sexo {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: white;
+    margin: 15px 0;
+}
+
+.sexo label {
+    cursor: pointer;
+}
+
+button.botao_login {
+    background: #0066cc;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.botao_login:hover {
+    background: #0080ff;
+    transform: translateY(-2px);
+}
+
+.resumo {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.resumo h3 {
+    margin-bottom: 10px;
+    color: #66b3ff;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.total {
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 10px;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #66b3ff;
+}
